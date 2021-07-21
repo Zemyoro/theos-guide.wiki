@@ -1,4 +1,3 @@
-# WSL Errors
 Make sure to run all commands from the code blocks into terminal.
 
 ## Unable to locate package clang
