@@ -1,4 +1,3 @@
-# Instructions (For Ubuntu based distros and WSL) 
 Make sure to run all commands from the code blocks into terminal.
 
 
