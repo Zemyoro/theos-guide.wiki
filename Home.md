@@ -1,6 +1,5 @@
 ## Table of Contents
 * [Ubuntu & WSL Guide](https://github.com/Zemyoro/theos-guide/wiki/Instructions-(For-Ubuntu-based-distros-and-WSL)(Bash-Shell))
-* [Arch Guide](https://github.com/Zemyoro/theos-guide/wiki/(Not-Working)-Instructions-(For-Arch-based-distros)(Bash-Shell)) (Not Working)
 * [WSL Errors](https://github.com/Zemyoro/theos-guide/wiki/WSL-Errors)
 
 # Disclaimer
