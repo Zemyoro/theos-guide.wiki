@@ -1,6 +1,6 @@
 Make sure to run all commands from the code blocks into terminal.
 
-## THIS GUIDE DOES NOT WORK YET (I'm still new to Arch, so it's a bit difficult)
+## THIS GUIDE DOES NOT WORK YET ([Disclaimer](https://github.com/Zemyoro/theos-guide/wiki))
 ## Enabling AUR (If not already enabled)
 
 * Open: Add/Remove Software (pamac)
