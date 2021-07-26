@@ -5,6 +5,6 @@
 
 # Disclaimer
 * Theos is from `theos/theos`
-* The toolchain is from `sbingner/llvm-project` if you want Swift support `CRKatri/llvm-project`
+* The toolchain is from `sbingner/llvm-project` if you want Swift support `CRKatri/llvm-project/releases`
 * The SDKs are from `xybp888/iOS-SDKs` if you want Official SDKs `theos/sdks`
 * Ubuntu/WSL Guide uses these packages: `apt`, `update-alternatives`, `echo`, `bash`(Shell), `git`, `nano`, `curl`, `tar`, `unzip`
